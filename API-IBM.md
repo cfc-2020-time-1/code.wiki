@@ -2,12 +2,15 @@
 
 ### Requisicao **POST**: (_Create_)
 [_https://hacka.us-south.cf.appdomain.cloud/api/IBM/add_**TABLE**]
+(enviar o json no body)
 
 ### Requisicao **PUT**: (_Update_)
 [_https://hacka.us-south.cf.appdomain.cloud/api/IBM/update_**TABLE**]
+(enviar o json no body)
 
 ### Requisicao **DELETE**: (_Delete_)
 [_https://hacka.us-south.cf.appdomain.cloud/api/IBM/delete_**TABLE**]
+(enviar os parametros na query: parametros => id, rev)
 
 ### **Tabelas:**
 * _produtor_
