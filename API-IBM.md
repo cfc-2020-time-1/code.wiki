@@ -9,7 +9,7 @@
 (enviar o json no body)
 
 ### Requisicao **DELETE**: (_Delete_)
-[_https://hacka.us-south.cf.appdomain.cloud/api/IBM/delete_**TABLE**]
+[_https://hacka.us-south.cf.appdomain.cloud/api/IBM/delete_**TABLE**?id=VALUE&rev=VALUE]
 (enviar os parametros na query: parametros => id, rev)
 
 ### **Tabelas:**
