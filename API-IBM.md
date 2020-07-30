@@ -22,7 +22,8 @@
 * _distribuidor_
 
 ### **Exemplo JSONs:**
-* **Produtor**:
+
+**Produtor**:
     
     { 
 	"_id": "",
