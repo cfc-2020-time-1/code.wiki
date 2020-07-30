@@ -4,9 +4,12 @@
 [_https://hacka.us-south.cf.appdomain.cloud/api/IBM/add_**TABLE**]
 
 ### Requisicao **POST**: (_Find_)
-[_https://hacka.us-south.cf.appdomain.cloud/api/IBM/find_**TABLE**]
+[_https://hacka.us-south.cf.appdomain.cloud/api/IBM/postfind]
 
 (enviar o json no body)
+
+### Requisicao **GET**: (_Find_)
+[_https://hacka.us-south.cf.appdomain.cloud/api/IBM/getfind?business=NOME_TABELA&field="NOME_CAMPO"&value=VALOR_CAMPO&limit=QTD_DE_RETORNO]
 
 ### Requisicao **PUT**: (_Update_)
 [_https://hacka.us-south.cf.appdomain.cloud/api/IBM/update_**TABLE**]
@@ -26,16 +29,15 @@
 
 ### **Exemplo JSONs:**
 
-**Finds**:
+**Finds Post**:
 
 (Enviar a query no body, deste formato)
 
-    {
-        "selector": {
-            "NOME_CAMPO": {"$eq": "VALOR_FILTRO"}
-        },
-        "limit": 10,
-        "skip": 0
+    { 
+        "business": "NOME_TABELA",
+        "field": "NOME_CAMPO", 
+        "value": "VALOR_CAMPO",
+        "limit": "QTDE_DE_RETORNO"
     }
 
 **Retorno do Find**:
@@ -52,7 +54,9 @@
              "VALOR",
              "VALOR"
           ],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        },
           {
           "_id": "VALOR",
@@ -61,7 +65,9 @@
           "contato": "VALOR",
           "tipoproduto": "VALOR",
           "materiaprima": [VALOR],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        },
           {
           "_id": "VALOR",
@@ -70,7 +76,9 @@
           "contato": "VALOR",
           "tipoproduto": "VALOR",
           "materiaprima": [VALOR],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        },
           {
           "_id": "VALOR",
@@ -79,7 +87,9 @@
           "contato": "VALOR",
           "tipoproduto": "VALOR",
           "materiaprima": [VALOR],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        },
           {
           "_id": "VALOR",
@@ -88,7 +98,9 @@
           "contato": "VALOR",
           "tipoproduto": "VALOR",
           "materiaprima": [VALOR],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        },
           {
           "_id": "VALOR",
@@ -97,7 +109,9 @@
           "contato": "VALOR",
           "tipoproduto": "VALOR",
           "materiaprima": [VALOR],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        },
           {
           "_id": "VALOR",
@@ -106,7 +120,9 @@
           "contato": "VALOR",
           "tipoproduto": "VALOR",
           "materiaprima": [VALOR],
-          "status": "VALOR"
+          "status": "VALOR",
+          "imagem": "VALOR",
+          "url": "VALOR"
        }
     ]}
 
@@ -119,6 +135,8 @@
   	"contato": "VALOR",
   	"tipoproduto": "VALOR",	
   	"status": "VALOR",
+        "imagem": "VALOR",
+        "url": "VALOR",
   	"materiaprima": ["VALOR","VALOR","VALOR"]
     }
 
@@ -131,6 +149,8 @@
   	"contato": "VALOR",
   	"tipoproduto": "VALOR",	
   	"status": "VALOR",
+        "imagem": "VALOR",
+        "url": "VALOR",
   	"materiaprima": ["VALOR","VALOR","VALOR"],
   	"produto": ["VALOR", "VALOR"]
     }
@@ -144,6 +164,8 @@
   	"contato": "VALOR",
   	"tipoproduto": "VALOR",	
   	"status": "VALOR",
+        "imagem": "VALOR",
+        "url": "VALOR",
   	"equipamentos": ["VALOR","VALOR","VALOR"],
   	"recursos": ["VALOR", "VALOR"]
     }
@@ -157,6 +179,8 @@
   	"contato": "VALOR",
   	"tipotransporte": "VALOR",	
   	"status": "VALOR",
+        "imagem": "VALOR",
+        "url": "VALOR",
   	"equipamentos": ["VALOR","VALOR","VALOR"],
   	"produto": ["VALOR", "VALOR"]
     }
