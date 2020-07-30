@@ -1,11 +1,11 @@
 # Utilizacao da API (Zenvia)
 
 ### Requisicao **POST**:
-[_https://hacka.us-south.cf.appdomain.cloud/api/Whatsapp/sendmessage]
+[_https://hacka.us-south.cf.appdomain.cloud/api/Whatsapp/sendmessage_]
 
-[_https://hacka.us-south.cf.appdomain.cloud/api/Whatsapp/webhookmessage]
+[_https://hacka.us-south.cf.appdomain.cloud/api/Whatsapp/webhookmessage_]
 
-[_https://hacka.us-south.cf.appdomain.cloud/api/Whatsapp/webhookstatus]
+[_https://hacka.us-south.cf.appdomain.cloud/api/Whatsapp/webhookstatus_]
 
 (enviar o json no body)
 
