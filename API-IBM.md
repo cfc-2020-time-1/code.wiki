@@ -3,6 +3,9 @@
 ### Requisicao **POST**: (_Create_)
 [_https://hacka.us-south.cf.appdomain.cloud/api/IBM/add_**TABLE**]
 
+### Requisicao **POST**: (_Find_)
+[_https://hacka.us-south.cf.appdomain.cloud/api/IBM/find_**TABLE**]
+
 (enviar o json no body)
 
 ### Requisicao **PUT**: (_Update_)
@@ -22,6 +25,90 @@
 * _distribuidor_
 
 ### **Exemplo JSONs:**
+
+**Finds**:
+
+(Enviar a query no body, deste formato)
+
+    {
+        "selector": {
+            "NOME_CAMPO": {"$eq": "VALOR_FILTRO"}
+        },
+        "limit": 10,
+        "skip": 0
+    }
+
+**Retorno do Find**:
+
+    {"docs": [
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima":       [
+             "VALOR",
+             "VALOR",
+             "VALOR"
+          ],
+          "status": "VALOR"
+       },
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima": [VALOR],
+          "status": "VALOR"
+       },
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima": [VALOR],
+          "status": "VALOR"
+       },
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima": [VALOR],
+          "status": "VALOR"
+       },
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima": [VALOR],
+          "status": "VALOR"
+       },
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima": [VALOR],
+          "status": "VALOR"
+       },
+          {
+          "_id": "VALOR",
+          "_rev": "VALOR",
+          "nome": "VALOR",
+          "contato": "VALOR",
+          "tipoproduto": "VALOR",
+          "materiaprima": [VALOR],
+          "status": "VALOR"
+       }
+    ]}
 
 **Produtor**:
     
