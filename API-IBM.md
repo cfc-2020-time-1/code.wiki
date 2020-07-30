@@ -14,3 +14,51 @@
 * _beneficiador_
 * _fornecedor_
 * _distribuidor_
+
+### **Exemplo JSONs:**
+* **Produtor**:
+    `{ 
+	"_id": "",
+	"_rev": "", 
+  	"nome": "VALOR",
+  	"contato": "VALOR",
+  	"tipoproduto": "VALOR",	
+  	"status": "VALOR",
+  	"materiaprima": ["VALOR","VALOR","VALOR"]
+    }`
+
+**Beneficiaro**:
+    `{ 
+	"_id": "",
+	"_rev": "", 
+  	"nome": "VALOR",
+  	"contato": "VALOR",
+  	"tipoproduto": "VALOR",	
+  	"status": "VALOR",
+  	"materiaprima": ["VALOR","VALOR","VALOR"],
+  	"produto": ["VALOR", "VALOR"]
+    }`
+
+**Fornecedor**:
+    `{ 
+	"_id": "",
+	"_rev": "", 
+  	"nome": "VALOR",
+  	"contato": "VALOR",
+  	"tipoproduto": "VALOR",	
+  	"status": "VALOR",
+  	"equipamentos": ["VALOR","VALOR","VALOR"],
+  	"recursos": ["VALOR", "VALOR"]
+    }`
+
+**Distribuidor**:
+    `{ 
+	"_id": "",
+	"_rev": "", 
+  	"nome": "VALOR",
+  	"contato": "VALOR",
+  	"tipotransporte": "VALOR",	
+  	"status": "VALOR",
+  	"equipamentos": ["VALOR","VALOR","VALOR"],
+  	"produto": ["VALOR", "VALOR"]
+    }`
